@@ -7,20 +7,44 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 import parcial3.Model.Paciente;
+import parcial3.Service.ClasificadorPacientes;
+import parcial3.Service.DesencolarColas;
 import parcial3.Service.LectorPacientes;
+import parcial3.Util.MostrarInfo;
+import parcial3.Util.ResultadoSimulacion;
+
 import java.util.List;
 
 public class App {
     private final static Logger logger = LogManager.getLogger(App.class);
-   
+
     public static void main(String[] args) {
+
         LectorPacientes lector = new LectorPacientes();
         lector.cargarPacientesDesdeJSON();
         List<Paciente> pacientes = lector.getPacientesLeidos();
 
-        System.out.println(pacientes.size());
+        System.out.println("Pacientes leídos: " + pacientes.size());
         for (Paciente p : pacientes) {
-            System.out.println(p.getId() + ", " + p.getEdad());
+            System.out.println("ID: " + p.getId() + ", Edad: " + p.getEdad());
         }
+
+        ClasificadorPacientes clasificador = new ClasificadorPacientes();
+        clasificador.clasificarListaPacientes(pacientes);
+
+        System.out.println("\nCOLAS PRIORIDAD AL INICIO");
+
+        System.out.println("COLA ALTA PRIORIDAD:");
+        System.out.print(MostrarInfo.mostrarCola(clasificador.getColaPrioridadAlta()));
+        System.out.println("COLA MEDIA PRIORIDAD:");
+        System.out.print(MostrarInfo.mostrarCola(clasificador.getColaPrioridadMedia()));
+        System.out.println("COLA BAJA PRIORIDAD:");
+        System.out.print(MostrarInfo.mostrarCola(clasificador.getColaPrioridadBaja()));
+
+        System.out.println("\nSIMULACIÓN DE ATENCIÓN");
+
+        ResultadoSimulacion resultado = DesencolarColas.simular(clasificador);
+
+        System.out.println(MostrarInfo.mostrarSimulacion(resultado));
     }
 }

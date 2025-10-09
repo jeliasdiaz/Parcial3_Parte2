@@ -1,29 +1,128 @@
 [
   {
-    "id": "P1",
+    "id": "01",
     "edad": 80,
     "antecedentes": ["hipertensión"],
     "dolencias": ["dificultad respiratoria"],
-    "signosVitales": { "frecuenciaCardiaca": 110, "presionArterial": "150/90", "saturacionOxigeno": 88.0, "temperatura": 37.5 },
+    "signosVitales": {
+      "frecuenciaCardiaca": 110,
+      "presionArterial": "150/90",
+      "saturacionOxigeno": 88.0,
+      "temperatura": 37.5
+    },
     "nivelDolor": 9,
     "factoresSociales": ["vive solo"]
   },
   {
-    "id": "P2",
+    "id": "02",
     "edad": 45,
     "antecedentes": ["diabetes"],
     "dolencias": ["fiebre alta"],
-    "signosVitales": { "frecuenciaCardiaca": 90, "presionArterial": "130/80", "saturacionOxigeno": 92.0, "temperatura": 38.2 },
+    "signosVitales": {
+      "frecuenciaCardiaca": 90,
+      "presionArterial": "130/80",
+      "saturacionOxigeno": 92.0,
+      "temperatura": 38.2
+    },
     "nivelDolor": 6,
     "factoresSociales": ["apoyo familiar"]
   },
   {
-    "id": "P3",
+    "id": "03",
     "edad": 25,
     "antecedentes": [],
     "dolencias": ["dolor de garganta"],
-    "signosVitales": { "frecuenciaCardiaca": 78, "presionArterial": "120/70", "saturacionOxigeno": 98.0, "temperatura": 36.6 },
+    "signosVitales": {
+      "frecuenciaCardiaca": 78,
+      "presionArterial": "120/70",
+      "saturacionOxigeno": 98.0,
+      "temperatura": 36.6
+    },
     "nivelDolor": 2,
     "factoresSociales": []
+  },
+  {
+    "id": "04",
+    "edad": 72,
+    "antecedentes": ["hipertensión", "diabetes tipo 2"],
+    "dolencias": ["dolor torácico", "dificultad respiratoria"],
+    "signosVitales": {
+      "frecuenciaCardiaca": 95,
+      "presionArterial": "180/100",
+      "saturacionOxigeno": 89,
+      "temperatura": 37.2
+    },
+    "nivelDolor": 8,
+    "factoresSociales": ["vive solo", "mayor de 70 años"]
+  },
+  {
+    "id": "05",
+    "edad": 35,
+    "antecedentes": ["ninguno"],
+    "dolencias": ["fiebre persistente", "dolor de cabeza"],
+    "signosVitales": {
+      "frecuenciaCardiaca": 88,
+      "presionArterial": "120/80",
+      "saturacionOxigeno": 96,
+      "temperatura": 39.2
+    },
+    "nivelDolor": 6,
+    "factoresSociales": ["acompañado"]
+  },
+  {
+    "id": "06",
+    "edad": 5,
+    "antecedentes": ["ninguno"],
+    "dolencias": ["trauma craneoencefálico", "sangrado leve"],
+    "signosVitales": {
+      "frecuenciaCardiaca": 100,
+      "presionArterial": "90/60",
+      "saturacionOxigeno": 98,
+      "temperatura": 36.8
+    },
+    "nivelDolor": 7,
+    "factoresSociales": ["menor de edad", "sin acompañante"]
+  },
+  {
+    "id": "07",
+    "edad": 60,
+    "antecedentes": ["diabetes", "hipertensión"],
+    "dolencias": ["dolor abdominal fuerte", "náuseas"],
+    "signosVitales": {
+      "frecuenciaCardiaca": 82,
+      "presionArterial": "140/90",
+      "saturacionOxigeno": 93,
+      "temperatura": 37.8
+    },
+    "nivelDolor": 7,
+    "factoresSociales": ["acompañado", "apoyo familiar"]
+  },
+  {
+    "id": "08",
+    "edad": 25,
+    "antecedentes": ["ninguno"],
+    "dolencias": ["dolor de cabeza leve", "mareos"],
+    "signosVitales": {
+      "frecuenciaCardiaca": 75,
+      "presionArterial": "120/80",
+      "saturacionOxigeno": 99,
+      "temperatura": 36.5
+    },
+    "nivelDolor": 3,
+    "factoresSociales": ["acompañado"]
+  },
+  {
+    "id": "09",
+    "edad": 80,
+    "antecedentes": ["cáncer en tratamiento", "anemia"],
+    "dolencias": ["dificultad respiratoria", "dolor torácico", "tos persistente"],
+    "signosVitales": {
+      "frecuenciaCardiaca": 110,
+      "presionArterial": "110/70",
+      "saturacionOxigeno": 85,
+      "temperatura": 38.5
+    },
+    "nivelDolor": 9,
+    "factoresSociales": ["acompañado", "apoyo familiar"]
   }
 ]

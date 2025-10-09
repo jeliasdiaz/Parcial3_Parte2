@@ -119,7 +119,9 @@ public class PuntajePacientes {
         String factorLowerCase;
         for (String factor : paciente.getFactoresSociales()) {
             factorLowerCase = factor.toLowerCase();
-            // Casos especiales: "menor sin acompañante" y "vive solo" con edad > 70
+            // Casos especiales: "menor sin acompañante" y "vive solo" con edad > 70 se pueden quemar para este caso,
+            // ya que son condiciones que juntas definen alta prioridad. De momento no duplicamos o añadimos más datos "redundantes"
+            // a las listas
             if (FACTORES_CRITICOS.stream().anyMatch(factorLowerCase::contains)
                     || (factorLowerCase.contains("menor") && factorLowerCase.contains("sin acompañante"))
                     || (factorLowerCase.contains("vive solo") && paciente.getEdad() > 70)) {
