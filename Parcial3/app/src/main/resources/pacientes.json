@@ -1,0 +1,29 @@
+[
+  {
+    "id": "P1",
+    "edad": 80,
+    "antecedentes": ["hipertensión"],
+    "dolencias": ["dificultad respiratoria"],
+    "signosVitales": { "frecuenciaCardiaca": 110, "presionArterial": "150/90", "saturacionOxigeno": 88.0, "temperatura": 37.5 },
+    "nivelDolor": 9,
+    "factoresSociales": ["vive solo"]
+  },
+  {
+    "id": "P2",
+    "edad": 45,
+    "antecedentes": ["diabetes"],
+    "dolencias": ["fiebre alta"],
+    "signosVitales": { "frecuenciaCardiaca": 90, "presionArterial": "130/80", "saturacionOxigeno": 92.0, "temperatura": 38.2 },
+    "nivelDolor": 6,
+    "factoresSociales": ["apoyo familiar"]
+  },
+  {
+    "id": "P3",
+    "edad": 25,
+    "antecedentes": [],
+    "dolencias": ["dolor de garganta"],
+    "signosVitales": { "frecuenciaCardiaca": 78, "presionArterial": "120/70", "saturacionOxigeno": 98.0, "temperatura": 36.6 },
+    "nivelDolor": 2,
+    "factoresSociales": []
+  }
+]

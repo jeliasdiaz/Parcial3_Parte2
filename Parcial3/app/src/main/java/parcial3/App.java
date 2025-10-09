@@ -7,14 +7,20 @@ import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
 import parcial3.Model.Paciente;
+import parcial3.Service.LectorPacientes;
+import java.util.List;
 
 public class App {
     private final static Logger logger = LogManager.getLogger(App.class);
    
     public static void main(String[] args) {
-        System.out.println("Hola");
-        Paciente paciente = new Paciente("123", 30, null, null, null, 5, null);
-        logger.info("Paciente ID: " + paciente.getId());
-        logger.info("FIN");
+        LectorPacientes lector = new LectorPacientes();
+        lector.cargarPacientesDesdeJSON();
+        List<Paciente> pacientes = lector.getPacientesLeidos();
+
+        System.out.println(pacientes.size());
+        for (Paciente p : pacientes) {
+            System.out.println(p.getId() + ", " + p.getEdad());
+        }
     }
 }

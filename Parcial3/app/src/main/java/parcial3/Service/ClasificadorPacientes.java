@@ -51,4 +51,11 @@ public class ClasificadorPacientes implements IClasificadorPacientes {
     public int getTotalPacientesEnEspera() {
         return colaPrioridadAlta.size() + colaPrioridadMedia.size() + colaPrioridadBaja.size();
     }
+
+    // Método que recorre la lista de pacientes y los clasifica
+    public void clasificarListaPacientes(java.util.List<Paciente> pacientes) {
+        for (Paciente paciente : pacientes) {
+            clasificarPaciente(paciente);
+        }
+    }
 }
