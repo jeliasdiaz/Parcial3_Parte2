@@ -12,6 +12,7 @@ import parcial3.Service.DesencolarColas;
 import parcial3.Service.LectorPacientes;
 import parcial3.Util.MostrarInfo;
 import parcial3.Util.ResultadoSimulacion;
+import parcial3.Util.GraficarInfo;
 
 import java.util.List;
 
@@ -46,5 +47,17 @@ public class App {
         ResultadoSimulacion resultado = DesencolarColas.simular(clasificador);
 
         System.out.println(MostrarInfo.mostrarSimulacion(resultado));
+
+        // Generar gráficos con los resultados de la simulación
+        System.out.println("\nGenerando gráficos...");
+        
+        int altaAtendidos = resultado.getAtendidosAlta();
+        int mediaAtendidos = resultado.getAtendidosMedia();
+        int bajaAtendidos = resultado.getAtendidosBaja();
+        
+        GraficarInfo.generarGraficoBarras(altaAtendidos, mediaAtendidos, bajaAtendidos);
+        GraficarInfo.generarGraficoPastel(altaAtendidos, mediaAtendidos, bajaAtendidos);
+        GraficarInfo.generarGraficoLineasTiempos(resultado.getPacientesAtendidos(), resultado.getTiemposEspera());
+            
     }
 }

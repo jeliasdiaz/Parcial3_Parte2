@@ -35,7 +35,7 @@ class SignosVitalesJSON {
 public class LectorPacientes {
 
     private static final Logger logger = LogManager.getLogger(LectorPacientes.class);
-    private static final String RUTA_JSON = "C:\\Users\\david\\Documents\\GitHub\\Parcial3_Parte2\\Parcial3\\app\\src\\main\\resources\\pacientes.json";
+    private static final String RUTA_JSON = "C:\\Users\\diazm\\OneDrive\\Escritorio\\Parcial3_Parte2\\Parcial3\\app\\src\\main\\resources\\pacientes.json";
     private static List<Paciente> pacientesLeidos = new ArrayList<>();
     private static boolean archivoLeido = false;
     private final Gson gson;
