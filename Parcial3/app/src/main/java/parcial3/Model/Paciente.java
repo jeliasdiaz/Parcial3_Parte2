@@ -3,9 +3,8 @@ package parcial3.Model;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import java.util.List;
+
 // Clase que define a un paciente
-
-
 public class Paciente implements Comparable<Paciente> {
 
     private final static Logger logger = LogManager.getLogger(Paciente.class);
@@ -22,14 +21,43 @@ public class Paciente implements Comparable<Paciente> {
     public Paciente(String id, int edad, List<String> antecedentes, List<String> dolencias, SignosVitales signosVitales,
             int nivelDolor, List<String> factoresSociales) {
         logger.info("Creando paciente con ID: " + id);
-        this.id = id;
-        this.edad = edad;
-        this.antecedentes = antecedentes;
-        this.dolencias = dolencias;
-        this.signosVitales = signosVitales;
-        this.nivelDolor = nivelDolor;
-        this.factoresSociales = factoresSociales;
-        this.tiempoIngreso = System.currentTimeMillis();
+        try {
+            if (id == null || id.isEmpty()) {
+                logger.warn("ID de paciente nulo o vacío");
+                throw new IllegalArgumentException("El ID del paciente no puede ser nulo o vacío");
+            }
+            if (edad < 0 || edad > 130) {
+                logger.warn("Edad fuera de rango: " + edad);
+                throw new IllegalArgumentException("La edad debe estar entre 0 y 130 años");
+            }
+            if (signosVitales == null) {
+                logger.warn("Signos vitales nulos");
+                throw new IllegalArgumentException("Los signos vitales no pueden ser nulos");
+            }
+            if (nivelDolor < 0 || nivelDolor > 10) {
+                logger.warn("Nivel de dolor fuera de rango: " + nivelDolor);
+                throw new IllegalArgumentException("El nivel de dolor debe estar entre 0 y 10");
+            }
+        
+            this.id = id;
+            this.edad = edad;
+            this.antecedentes = antecedentes;
+            this.dolencias = dolencias;
+            this.signosVitales = signosVitales;
+            this.nivelDolor = nivelDolor;
+            this.factoresSociales = factoresSociales;
+            this.tiempoIngreso = System.currentTimeMillis();
+            
+            logger.info("Paciente creado creado exitosamente: " + id);
+
+        } catch (IllegalArgumentException e) {
+            logger.warn("Error al crear paciente: " + e.getMessage());
+            throw e;
+        //Para cubrir excepciones genericas
+        } catch (Exception e) {
+            logger.warn("Excepción generica al crear paciente", e);
+            throw new RuntimeException("Error generico al crear paciente", e);
+        }
     }
 
     public long getTiempoIngreso() {
@@ -85,7 +113,7 @@ public class Paciente implements Comparable<Paciente> {
         if (comparacionPrioridad != 0) {
             return comparacionPrioridad;
         }
-        comparacionPrioridad = Integer.compare(otroPaciente.getEdad(), this.getEdad());
+        comparacionPrioridad = Integer.compare(otroPaciente.getEdad(), this.getEdad()); // Si los puntos estan empatados, se define por la edad
         return comparacionPrioridad;
     }
 

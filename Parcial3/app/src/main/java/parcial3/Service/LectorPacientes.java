@@ -35,7 +35,7 @@ class SignosVitalesJSON {
 public class LectorPacientes {
 
     private static final Logger logger = LogManager.getLogger(LectorPacientes.class);
-    private static final String RUTA_JSON = "C:\\Users\\diazm\\OneDrive\\Escritorio\\Parcial3_Parte2\\Parcial3\\app\\src\\main\\resources\\pacientes.json";
+    private static final String RUTA_JSON = "C:\\Users\\david\\Documents\\GitHub\\Parcial3_Parte2\\Parcial3\\app\\src\\main\\resources\\pacientes.json";
     private static List<Paciente> pacientesLeidos = new ArrayList<>();
     private static boolean archivoLeido = false;
     private final Gson gson;
@@ -52,29 +52,49 @@ public class LectorPacientes {
             Type listType = new TypeToken<List<PacienteJSON>>() {
             }.getType();
             List<PacienteJSON> pacientesJSON = gson.fromJson(fileReader, listType);
+            if (pacientesJSON == null) {
+                logger.warn("El archivo JSON no contiene pacientes o está mal formado");
+                throw new IllegalArgumentException("El archivo JSON no contiene pacientes o está mal formado");
+            }
             Paciente paciente;
             SignosVitales signosVitales;
             for (PacienteJSON pacienteJSON : pacientesJSON) {
-                signosVitales = new SignosVitales(
-                        pacienteJSON.signosVitales.frecuenciaCardiaca,
-                        pacienteJSON.signosVitales.presionArterial,
-                        pacienteJSON.signosVitales.saturacionOxigeno,
-                        pacienteJSON.signosVitales.temperatura);
-                paciente = new Paciente(
-                        pacienteJSON.id,
-                        pacienteJSON.edad,
-                        pacienteJSON.antecedentes,
-                        pacienteJSON.dolencias,
-                        signosVitales,
-                        pacienteJSON.nivelDolor,
-                        pacienteJSON.factoresSociales);
-                pacientesLeidos.add(paciente);
+                if (pacienteJSON == null || pacienteJSON.signosVitales == null) {
+                    logger.warn("Paciente o signos vitales nulos en el JSON, se omite entrada");
+                    continue;
+                }
+                try {
+                    signosVitales = new SignosVitales(
+                            pacienteJSON.signosVitales.frecuenciaCardiaca,
+                            pacienteJSON.signosVitales.presionArterial,
+                            pacienteJSON.signosVitales.saturacionOxigeno,
+                            pacienteJSON.signosVitales.temperatura);
+                    paciente = new Paciente(
+                            pacienteJSON.id,
+                            pacienteJSON.edad,
+                            pacienteJSON.antecedentes,
+                            pacienteJSON.dolencias,
+                            signosVitales,
+                            pacienteJSON.nivelDolor,
+                            pacienteJSON.factoresSociales);
+                    pacientesLeidos.add(paciente);
+                } catch (IllegalArgumentException e) {
+                    logger.warn("Error de validación al crear paciente desde JSON: " + e.getMessage());
+                } catch (Exception e) {
+                    logger.warn("Excepción inesperada al crear paciente desde JSON", e);
+                }
             }
             archivoLeido = true;
             logger.info("Archivo de pacientes leído exitosamente.");
+        } catch (IllegalArgumentException e) {
+            logger.warn("Error de validación al leer pacientes: " + e.getMessage());
+            throw e;
         } catch (IOException e) {
-            logger.error("Error al leer el archivo: {}", e.getMessage());
+            logger.warn("Error de IO al leer el archivo: {}", e.getMessage());
             throw new RuntimeException("Error al leer el archivo de pacientes: " + e.getMessage());
+        } catch (Exception e) {
+            logger.warn("Excepción inesperada al leer pacientes desde JSON", e);
+            throw new RuntimeException("Error inesperado al leer pacientes desde JSON", e);
         }
     }
 

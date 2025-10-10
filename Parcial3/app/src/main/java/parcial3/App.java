@@ -16,48 +16,46 @@ import parcial3.Util.GraficarInfo;
 
 import java.util.List;
 
+// En el main vamos a definir el flujo del programa
 public class App {
     private final static Logger logger = LogManager.getLogger(App.class);
 
     public static void main(String[] args) {
+        try {
+            logger.info("Iniciando la aplicación");
+            LectorPacientes lector = new LectorPacientes();
+            lector.cargarPacientesDesdeJSON();
+            List<Paciente> pacientes = lector.getPacientesLeidos();
 
-        LectorPacientes lector = new LectorPacientes();
-        lector.cargarPacientesDesdeJSON();
-        List<Paciente> pacientes = lector.getPacientesLeidos();
+            ClasificadorPacientes clasificador = new ClasificadorPacientes();
+            clasificador.clasificarListaPacientes(pacientes);
 
-        System.out.println("Pacientes leídos: " + pacientes.size());
-        for (Paciente p : pacientes) {
-            System.out.println("ID: " + p.getId() + ", Edad: " + p.getEdad());
+            System.out.println("\nCOLAS PRIORIDAD AL INICIO");
+
+            System.out.println("COLA ALTA PRIORIDAD:");
+            System.out.print(MostrarInfo.mostrarCola(clasificador.getColaPrioridadAlta()));
+            System.out.println("COLA MEDIA PRIORIDAD:");
+            System.out.print(MostrarInfo.mostrarCola(clasificador.getColaPrioridadMedia()));
+            System.out.println("COLA BAJA PRIORIDAD:");
+            System.out.print(MostrarInfo.mostrarCola(clasificador.getColaPrioridadBaja()));
+
+            System.out.println("\nSIMULACIÓN DE ATENCIÓN");
+
+            ResultadoSimulacion resultado = DesencolarColas.simular(clasificador);
+
+            System.out.println(MostrarInfo.mostrarSimulacion(resultado));
+
+            int altaAtendidos = resultado.getAtendidosAlta();
+            int mediaAtendidos = resultado.getAtendidosMedia();
+            int bajaAtendidos = resultado.getAtendidosBaja();
+
+            GraficarInfo.generarGraficoBarras(altaAtendidos, mediaAtendidos, bajaAtendidos);
+            GraficarInfo.generarGraficoPastel(altaAtendidos, mediaAtendidos, bajaAtendidos);
+            GraficarInfo.generarGraficoLineasTiempos(resultado.getPacientesAtendidos(), resultado.getTiemposEspera());
+            logger.info("Programa ejecutado correctamente");
+
+        } catch (Exception e) {
+            logger.warn("Excepción generica en la aplicación", e);
         }
-
-        ClasificadorPacientes clasificador = new ClasificadorPacientes();
-        clasificador.clasificarListaPacientes(pacientes);
-
-        System.out.println("\nCOLAS PRIORIDAD AL INICIO");
-
-        System.out.println("COLA ALTA PRIORIDAD:");
-        System.out.print(MostrarInfo.mostrarCola(clasificador.getColaPrioridadAlta()));
-        System.out.println("COLA MEDIA PRIORIDAD:");
-        System.out.print(MostrarInfo.mostrarCola(clasificador.getColaPrioridadMedia()));
-        System.out.println("COLA BAJA PRIORIDAD:");
-        System.out.print(MostrarInfo.mostrarCola(clasificador.getColaPrioridadBaja()));
-
-        System.out.println("\nSIMULACIÓN DE ATENCIÓN");
-
-        ResultadoSimulacion resultado = DesencolarColas.simular(clasificador);
-
-        System.out.println(MostrarInfo.mostrarSimulacion(resultado));
-
-        // Generar gráficos con los resultados de la simulación
-        System.out.println("\nGenerando gráficos...");
-        
-        int altaAtendidos = resultado.getAtendidosAlta();
-        int mediaAtendidos = resultado.getAtendidosMedia();
-        int bajaAtendidos = resultado.getAtendidosBaja();
-        
-        GraficarInfo.generarGraficoBarras(altaAtendidos, mediaAtendidos, bajaAtendidos);
-        GraficarInfo.generarGraficoPastel(altaAtendidos, mediaAtendidos, bajaAtendidos);
-        GraficarInfo.generarGraficoLineasTiempos(resultado.getPacientesAtendidos(), resultado.getTiemposEspera());
-            
     }
 }

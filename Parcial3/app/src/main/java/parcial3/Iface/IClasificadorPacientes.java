@@ -1,6 +1,5 @@
 package parcial3.Iface;
 
-import java.util.PriorityQueue;
 
 import parcial3.Model.Paciente;
 

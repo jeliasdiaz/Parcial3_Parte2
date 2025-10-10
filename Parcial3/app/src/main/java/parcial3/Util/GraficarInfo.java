@@ -1,6 +1,5 @@
 package parcial3.Util;
 
-
 import org.jfree.chart.ChartFactory;
 import org.jfree.chart.ChartUtils;
 import org.jfree.chart.JFreeChart;
@@ -12,10 +11,10 @@ import java.io.File;
 import java.util.List;
 import parcial3.Model.Paciente;
 
+// Se encontro la solucion de la libreria JFreeChart para generar Graficos, se le pidio a la IA que la implementara en el proyecto
 public class GraficarInfo {
-    // Se encontro la solucion de la libreria JFreeChart para generar Graficos, se le pidio a la IA que la implementara en El proyecto
 
-    private static final String IMAGENES_DIR = "C:\\Users\\diazm\\OneDrive\\Escritorio\\Parcial3_Parte2\\Parcial3\\app\\imagenesReporte";
+    private static final String IMAGENES_DIR = "C:\\Users\\david\\Documents\\GitHub\\Parcial3_Parte2\\Parcial3\\app\\imagenesReporte";
     
     private static void asegurarDirectorioExiste() {
         File dir = new File(IMAGENES_DIR);

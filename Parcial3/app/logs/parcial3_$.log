@@ -10,3 +10,57 @@
 2025-10-09 20:45:00 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 08
 2025-10-09 20:45:00 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 09
 2025-10-09 20:45:00 [main] INFO  parcial3.Service.LectorPacientes - Archivo de pacientes leído exitosamente.
+2025-10-10 14:28:43 [main] INFO  parcial3.Service.ClasificadorPacientes - Inicializando ClasificadorPacientes
+2025-10-10 14:28:43 [main] INFO  parcial3.Service.ClasificadorPacientes - Colas de prioridad inicializadas correctamente
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=80, PA=120/80, SO=98.0, T=36.5
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 1
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 1
+2025-10-10 14:28:43 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 1 = 180
+2025-10-10 14:28:43 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 1, puntos: 180
+2025-10-10 14:28:43 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 1 añadido a cola de prioridad MEDIA
+2025-10-10 14:28:43 [main] INFO  parcial3.Service.DesencolarColas - Iniciando desencolamiento
+2025-10-10 14:28:43 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad MEDIA: 1
+2025-10-10 14:28:43 [main] INFO  parcial3.Service.DesencolarColas - Simulación finalizada. Atendidos alta: 0, media: 1, baja: 0
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=80, PA=120/80, SO=98.0, T=36.5
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 
+2025-10-10 14:28:43 [main] WARN  parcial3.Model.Paciente - ID de paciente nulo o vacío
+2025-10-10 14:28:43 [main] WARN  parcial3.Model.Paciente - Error al crear paciente: El ID del paciente no puede ser nulo o vacío
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=80, PA=120/80, SO=98.0, T=36.5
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 1
+2025-10-10 14:28:43 [main] WARN  parcial3.Model.Paciente - Edad fuera de rango: -1
+2025-10-10 14:28:43 [main] WARN  parcial3.Model.Paciente - Error al crear paciente: La edad debe estar entre 0 y 130 años
+2025-10-10 14:28:43 [main] INFO  parcial3.Service.ClasificadorPacientes - Inicializando ClasificadorPacientes
+2025-10-10 14:28:43 [main] INFO  parcial3.Service.ClasificadorPacientes - Colas de prioridad inicializadas correctamente
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=80, PA=120/80, SO=98.0, T=36.5
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 1
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 1
+2025-10-10 14:28:43 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 1 = 180
+2025-10-10 14:28:43 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 1, puntos: 180
+2025-10-10 14:28:43 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 1 añadido a cola de prioridad MEDIA
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=-1, PA=120/80, SO=98.0, T=36.5
+2025-10-10 14:28:43 [main] WARN  parcial3.Model.SignosVitales - Frecuencia cardiaca inválida: -1
+2025-10-10 14:28:43 [main] WARN  parcial3.Model.SignosVitales - Error al crear signos vitales: La frecuencia cardiaca debe ser mayor que 0
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=80, PA=, SO=98.0, T=36.5
+2025-10-10 14:28:43 [main] WARN  parcial3.Model.SignosVitales - Presión arterial vacía o nula
+2025-10-10 14:28:43 [main] WARN  parcial3.Model.SignosVitales - Error al crear signos vitales: La presión arterial no puede ser nula o vacía
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=80, PA=120/80, SO=120.0, T=36.5
+2025-10-10 14:28:43 [main] WARN  parcial3.Model.SignosVitales - Saturación de oxígeno fuera de rango: 120.0
+2025-10-10 14:28:43 [main] WARN  parcial3.Model.SignosVitales - Error al crear signos vitales: La saturación de oxígeno debe estar entre 0 y 100
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=80, PA=120/80, SO=98.0, T=10.0
+2025-10-10 14:28:43 [main] WARN  parcial3.Model.SignosVitales - Temperatura fuera de rango: 10.0
+2025-10-10 14:28:43 [main] WARN  parcial3.Model.SignosVitales - Error al crear signos vitales: La temperatura debe estar entre 27 y 45 grados celsius
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=80, PA=120/80, SO=98.0, T=36.5
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 1
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 1
+2025-10-10 14:28:43 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 1 = 390
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=80, PA=120/80, SO=98.0, T=36.5
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 1
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 1
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=70, PA=120/80, SO=97.0, T=36.8
+2025-10-10 14:28:43 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.

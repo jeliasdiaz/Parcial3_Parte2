@@ -6,6 +6,72 @@ package parcial3;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 
+import parcial3.Model.*;
+import parcial3.Service.*;
+import parcial3.Util.*;
+import java.util.*;
+
+// Se le pidió a la IA que realizara pruebas unitarias
 class AppTest {
-    
+
+    @Test
+    void testPacienteCreacionValida() {
+        SignosVitales sv = new SignosVitales(80, "120/80", 98.0, 36.5);
+        Paciente p = new Paciente("1", 30, List.of("ninguno"), List.of("fiebre"), sv, 5, List.of("apoyo familiar"));
+        assertEquals("1", p.getId());
+        assertEquals(30, p.getEdad());
+        assertEquals(5, p.getNivelDolor());
+        assertEquals(sv, p.getSignosVitales());
+    }
+
+    @Test
+    void testPacienteCreacionInvalida() {
+        assertThrows(IllegalArgumentException.class, () -> new Paciente("", 30, List.of("a"), List.of("b"), new SignosVitales(80, "120/80", 98.0, 36.5), 5, List.of("a")));
+        assertThrows(IllegalArgumentException.class, () -> new Paciente("1", -1, List.of("a"), List.of("b"), new SignosVitales(80, "120/80", 98.0, 36.5), 5, List.of("a")));
+    }
+
+    @Test
+    void testSignosVitalesValidos() {
+        SignosVitales sv = new SignosVitales(70, "120/80", 97.0, 36.8);
+        assertEquals(70, sv.getFrecuenciaCardiaca());
+        assertEquals("120/80", sv.getPresionArterial());
+        assertEquals(97.0, sv.getSaturacionOxigeno());
+        assertEquals(36.8, sv.getTemperatura());
+    }
+
+    @Test
+    void testSignosVitalesInvalidos() {
+        assertThrows(IllegalArgumentException.class, () -> new SignosVitales(-1, "120/80", 98.0, 36.5));
+        assertThrows(IllegalArgumentException.class, () -> new SignosVitales(80, "", 98.0, 36.5));
+        assertThrows(IllegalArgumentException.class, () -> new SignosVitales(80, "120/80", 120.0, 36.5));
+        assertThrows(IllegalArgumentException.class, () -> new SignosVitales(80, "120/80", 98.0, 10.0));
+    }
+
+    @Test
+    void testClasificacion() {
+        ClasificadorPacientes clasificador = new ClasificadorPacientes();
+        SignosVitales sv = new SignosVitales(80, "120/80", 98.0, 36.5);
+        Paciente p = new Paciente("1", 30, List.of("ninguno"), List.of("fiebre"), sv, 5, List.of("apoyo familiar"));
+        clasificador.clasificarPaciente(p);
+        assertTrue(clasificador.getColaPrioridadMedia().contains(p) || clasificador.getColaPrioridadAlta().contains(p) || clasificador.getColaPrioridadBaja().contains(p));
+    }
+
+    @Test
+    void testPuntajeTotal() {
+        SignosVitales sv = new SignosVitales(80, "120/80", 98.0, 36.5);
+        Paciente p = new Paciente("1", 80, List.of("cáncer"), List.of("fiebre"), sv, 9, List.of("apoyo familiar"));
+        int puntos = PuntajePacientes.calcularPuntosTotales(p);
+        assertTrue(puntos > 0);
+    }
+
+    @Test
+    void testSimulacion() {
+        ClasificadorPacientes clasificador = new ClasificadorPacientes();
+        SignosVitales sv = new SignosVitales(80, "120/80", 98.0, 36.5);
+        Paciente p = new Paciente("1", 30, List.of("ninguno"), List.of("fiebre"), sv, 5, List.of("apoyo familiar"));
+        clasificador.clasificarPaciente(p);
+        ResultadoSimulacion resultado = DesencolarColas.simular(clasificador);
+        assertNotNull(resultado);
+        assertTrue(resultado.getPacientesAtendidos().size() > 0);
+    }
 }

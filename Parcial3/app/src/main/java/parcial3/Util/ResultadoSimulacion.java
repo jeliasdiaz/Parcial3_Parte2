@@ -3,8 +3,8 @@ package parcial3.Util;
 import parcial3.Model.Paciente;
 import java.util.List;
 
-// Esta clase define un objeto que tiene por objeto almacenar los resultados de la simulación
-// esto nos permite trabajar más fácil con los datos obtenidos de simular
+// Esta clase define un objeto que tiene por objetivo almacenar los resultados de la simulación,
+// esto nos permite trabajar más fácil con los datos obtenidos del método simular
 public class ResultadoSimulacion {
 
     private  List<Paciente> pacientesAtendidos;
