@@ -361,3 +361,175 @@
 2025-10-10 14:30:09 [main] INFO  parcial3.Service.DesencolarColas - Simulación finalizada. Atendidos alta: 5, media: 2, baja: 2
 2025-10-10 14:30:09 [main] INFO  parcial3.Util.MostrarInfo - Simulación mostrada correctamente
 2025-10-10 14:30:10 [main] INFO  parcial3.App - Programa ejecutado correctamente
+2025-10-10 14:34:30 [main] INFO  parcial3.App - Iniciando la aplicación
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.LectorPacientes - Leyendo el archivo de pacientes: C:\Users\david\Documents\GitHub\Parcial3_Parte2\Parcial3\app\src\main\resources\pacientes.json
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=110, PA=150/90, SO=88.0, T=37.5
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 01
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 01
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=90, PA=130/80, SO=92.0, T=38.2
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 02
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 02
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=78, PA=120/70, SO=98.0, T=36.6
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 03
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 03
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=95, PA=180/100, SO=89.0, T=37.2
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 04
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 04
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=88, PA=120/80, SO=96.0, T=39.2
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 05
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 05
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=100, PA=90/60, SO=98.0, T=36.8
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 06
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 06
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=82, PA=140/90, SO=93.0, T=37.8
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 07
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 07
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=75, PA=120/80, SO=99.0, T=36.5
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 08
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 08
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=110, PA=110/70, SO=85.0, T=38.5
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 09
+2025-10-10 14:34:30 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 09
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.LectorPacientes - Archivo de pacientes leído exitosamente.
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Inicializando ClasificadorPacientes
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Colas de prioridad inicializadas correctamente
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando lista de pacientes: 9
+2025-10-10 14:34:30 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 01 = 550
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 01, puntos: 550
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 01 añadido a cola de prioridad ALTA
+2025-10-10 14:34:30 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 02 = 300
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 02, puntos: 300
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 02 añadido a cola de prioridad ALTA
+2025-10-10 14:34:30 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 03 = 120
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 03, puntos: 120
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 03 añadido a cola de prioridad BAJA
+2025-10-10 14:34:30 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 04 = 550
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 04, puntos: 550
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 04 añadido a cola de prioridad ALTA
+2025-10-10 14:34:30 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 05 = 180
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 05, puntos: 180
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 05 añadido a cola de prioridad MEDIA
+2025-10-10 14:34:30 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 06 = 230
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 06, puntos: 230
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 06 añadido a cola de prioridad MEDIA
+2025-10-10 14:34:30 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 07 = 300
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 07, puntos: 300
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 07 añadido a cola de prioridad ALTA
+2025-10-10 14:34:30 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 08 = 120
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 08, puntos: 120
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 08 añadido a cola de prioridad BAJA
+2025-10-10 14:34:30 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 09 = 550
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 09, puntos: 550
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 09 añadido a cola de prioridad ALTA
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificación de lista de pacientes completada
+2025-10-10 14:34:30 [main] INFO  parcial3.Util.MostrarInfo - Cola mostrada correctamente
+2025-10-10 14:34:30 [main] INFO  parcial3.Util.MostrarInfo - Cola mostrada correctamente
+2025-10-10 14:34:30 [main] INFO  parcial3.Util.MostrarInfo - Cola mostrada correctamente
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.DesencolarColas - Iniciando desencolamiento
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad ALTA: 01
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad ALTA: 09
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad ALTA: 04
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad MEDIA: 06
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad MEDIA: 05
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad BAJA: 03
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad ALTA: 07
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad ALTA: 02
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad BAJA: 08
+2025-10-10 14:34:30 [main] INFO  parcial3.Service.DesencolarColas - Simulación finalizada. Atendidos alta: 5, media: 2, baja: 2
+2025-10-10 14:34:30 [main] INFO  parcial3.Util.MostrarInfo - Simulación mostrada correctamente
+2025-10-10 14:34:31 [main] INFO  parcial3.App - Programa ejecutado correctamente
+2025-10-10 14:35:05 [main] INFO  parcial3.App - Iniciando la aplicación
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.LectorPacientes - Leyendo el archivo de pacientes: C:\Users\david\Documents\GitHub\Parcial3_Parte2\Parcial3\app\src\main\resources\pacientes.json
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=110, PA=150/90, SO=88.0, T=37.5
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 01
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 01
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=90, PA=130/80, SO=92.0, T=38.2
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 02
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 02
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=78, PA=120/70, SO=98.0, T=36.6
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 03
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 03
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=95, PA=180/100, SO=89.0, T=37.2
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 04
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 04
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=88, PA=120/80, SO=96.0, T=39.2
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 05
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 05
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=100, PA=90/60, SO=98.0, T=36.8
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 06
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 06
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=82, PA=140/90, SO=93.0, T=37.8
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 07
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 07
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=75, PA=120/80, SO=99.0, T=36.5
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 08
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 08
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Creando signos vitales: FC=110, PA=110/70, SO=85.0, T=38.5
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.SignosVitales - Signos vitales creados exitosamente.
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Creando paciente con ID: 09
+2025-10-10 14:35:05 [main] INFO  parcial3.Model.Paciente - Paciente creado creado exitosamente: 09
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.LectorPacientes - Archivo de pacientes leído exitosamente.
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Inicializando ClasificadorPacientes
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Colas de prioridad inicializadas correctamente
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando lista de pacientes: 9
+2025-10-10 14:35:05 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 01 = 550
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 01, puntos: 550
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 01 añadido a cola de prioridad ALTA
+2025-10-10 14:35:05 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 02 = 300
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 02, puntos: 300
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 02 añadido a cola de prioridad ALTA
+2025-10-10 14:35:05 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 03 = 120
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 03, puntos: 120
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 03 añadido a cola de prioridad BAJA
+2025-10-10 14:35:05 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 04 = 550
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 04, puntos: 550
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 04 añadido a cola de prioridad ALTA
+2025-10-10 14:35:05 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 05 = 180
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 05, puntos: 180
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 05 añadido a cola de prioridad MEDIA
+2025-10-10 14:35:05 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 06 = 230
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 06, puntos: 230
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 06 añadido a cola de prioridad MEDIA
+2025-10-10 14:35:05 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 07 = 300
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 07, puntos: 300
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 07 añadido a cola de prioridad ALTA
+2025-10-10 14:35:05 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 08 = 120
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 08, puntos: 120
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 08 añadido a cola de prioridad BAJA
+2025-10-10 14:35:05 [main] INFO  parcial3.Util.PuntajePacientes - Puntaje total calculado para paciente ID: 09 = 550
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificando paciente ID: 09, puntos: 550
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Paciente ID: 09 añadido a cola de prioridad ALTA
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.ClasificadorPacientes - Clasificación de lista de pacientes completada
+2025-10-10 14:35:05 [main] INFO  parcial3.Util.MostrarInfo - Cola mostrada correctamente
+2025-10-10 14:35:05 [main] INFO  parcial3.Util.MostrarInfo - Cola mostrada correctamente
+2025-10-10 14:35:05 [main] INFO  parcial3.Util.MostrarInfo - Cola mostrada correctamente
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.DesencolarColas - Iniciando desencolamiento
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad ALTA: 01
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad ALTA: 09
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad ALTA: 04
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad MEDIA: 06
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad MEDIA: 05
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad BAJA: 03
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad ALTA: 07
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad ALTA: 02
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.DesencolarColas - Paciente atendido de prioridad BAJA: 08
+2025-10-10 14:35:05 [main] INFO  parcial3.Service.DesencolarColas - Simulación finalizada. Atendidos alta: 5, media: 2, baja: 2
+2025-10-10 14:35:05 [main] INFO  parcial3.Util.MostrarInfo - Simulación mostrada correctamente
+2025-10-10 14:35:06 [main] INFO  parcial3.App - Programa ejecutado correctamente
